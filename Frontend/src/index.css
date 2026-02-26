@@ -1,0 +1,145 @@
+body {
+
+  margin: 0;
+
+  font-family: Arial;
+
+  transition: 0.3s;
+
+}
+
+.dark {
+
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+
+  color: white;
+
+}
+
+.light {
+
+  background: #f4f4f4;
+
+  color: black;
+
+}
+
+.center {
+
+  display: flex;
+
+  gap: 20px;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 100vh;
+
+}
+
+.card {
+
+  background: rgba(255,255,255,0.1);
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  backdrop-filter: blur(10px);
+
+  animation: fade 0.5s;
+
+}
+
+input {
+
+  display: block;
+
+  margin-top: 10px;
+
+  padding: 10px;
+
+  border-radius: 5px;
+
+  border: none;
+
+}
+
+button {
+
+  margin-top: 10px;
+
+  padding: 10px;
+
+  border: none;
+
+  border-radius: 5px;
+
+  background: #00c6ff;
+
+  color: white;
+
+  cursor: pointer;
+
+}
+
+button:hover {
+
+  transform: scale(1.05);
+
+}
+
+.layout {
+
+  display: flex;
+
+}
+
+.sidebar {
+
+  width: 200px;
+
+  padding: 20px;
+
+  background: rgba(0,0,0,0.3);
+
+}
+
+.content {
+
+  padding: 20px;
+
+}
+
+.task {
+
+  background: rgba(255,255,255,0.1);
+
+  padding: 10px;
+
+  margin-top: 10px;
+
+  border-radius: 5px;
+
+}
+
+@keyframes fade {
+
+  from {
+
+    opacity: 0;
+
+    transform: translateY(10px);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+  }
+
+}
